@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abonnements - Minotti</title>
+    <link rel="stylesheet" href="abonnement.css">
+</head>
+<body>
+    <header>
+        <h1>Nos Abonnements</h1>
+        <a href="index.html" class="btn">Retour à l'accueil</a>
+    </header>
+
+    <section id="form-abonnement">
+        <h2>Abonnez-vous à Nos Offres</h2>
+        <form action="traitement_abonnement.php" method="post">
+            <div class="form-group">
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required placeholder="Entrez votre email">
+            </div>
+
+            <div class="form-group">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required placeholder="Entrez votre nom">
+            </div>
+
+            <div class="form-group">
+                <label for="plan">Choisissez un plan :</label>
+                <select id="plan" name="plan" required>
+                    <option value="mensuel">Abonnement Mensuel - 30 000 F</option>
+                    <option value="annuel">Abonnement Annuel - 300 000 F</option>
+                    <option value="semestriel">Abonnement Semestriel - 150 000 F</option>
+                    <option value="trimestriel">Abonnement Trimestriel - 80 000 F</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="preferences">Préférences alimentaires (facultatif) :</label>
+                <textarea id="preferences" name="preferences" placeholder="Exemple: végétarien, sans gluten, etc."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="paiement">Méthode de paiement :</label>
+                <select id="paiement" name="paiement" required>
+                    <option value="carte">Carte Bancaire</option>
+                    <option value="mobile_money">Mobile Money</option>
+                    <option value="espèces">Espèces (à la livraison)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">S'abonner</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> MINOTTI-Le meilleur choix!</p>
+    </footer>
+</body>
+</html>

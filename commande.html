@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commandes - Minotti</title>
+    <link rel="stylesheet" href="commande.css">
+</head>
+<body>
+    <header>
+        <h1>Commandez en Ligne</h1>
+        <a href="index.html" class="btn">Retour à l'accueil</a>
+    </header>
+
+    <section id="form-commande">
+        <h2>Passez Votre Commande</h2>
+        <form action="traitement_commande.php" method="post">
+            <div class="form-group">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required placeholder="Entrez votre nom">
+            </div>
+
+            <div class="form-group">
+                <label for="adresse">Adresse :</label>
+                <input type="text" id="adresse" name="adresse" required placeholder="Entrez votre adresse">
+            </div>
+
+            <div class="form-group">
+                <label for="telephone">Numéro de téléphone :</label>
+                <input type="tel" id="telephone" name="telephone" required placeholder="Entrez votre numéro de téléphone">
+            </div>
+
+            <div class="form-group">
+                <label for="produit">Choisissez votre produit :</label>
+                <select id="produit" name="produit" required>
+                    <option value="burger_classique">Burger Classique - 10 500 F</option>
+                    <option value="frites_croustillantes">Frites Croustillantes - 5 000 F</option>
+                    <option value="boisson_fraiche">Boisson Fraîche - 3 000 F</option>
+                    <option value="salade_fraiche">Salade Fraîche - 7 000 F</option>
+                    <option value="wrap_chicken">Wrap au Poulet - 8 000 F</option>
+                    <option value="dessert_chocolat">Dessert au Chocolat - 4 000 F</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="quantite">Quantité :</label>
+                <input type="number" id="quantite" name="quantite" min="1" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="instructions">Instructions spéciales :</label>
+                <textarea id="instructions" name="instructions" placeholder="Exemple: sans sauce épicée, etc."></textarea>
+            </div>
+
+            <button type="submit" class="btn">Commander</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> MINOTTI-Le meilleur choix !</p>
+    </footer>
+</body>
+</html>
